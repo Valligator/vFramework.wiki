@@ -1,0 +1,1 @@
+This is the public discussion forum for all topics Valligator, this includes roadmap, feature requests, and API structure discussions.
